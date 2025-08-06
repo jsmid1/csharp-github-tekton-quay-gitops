@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: csharp-github-tekton-quay-repository
+spec:
+  url: https://github.com/rhtap-qe-acc/csharp-github-tekton-quay
